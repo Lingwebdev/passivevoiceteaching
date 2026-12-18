@@ -1,0 +1,190 @@
+{
+  "verbs": [
+    {
+      "verb": "decorate",
+      "meaning": "装饰",
+      "forms": {
+        "present_simple": "decorate / decorates",
+        "simple_past": "decorated",
+        "past_participle": "decorated"
+      },
+      "sentences": {
+        "present_simple": {
+          "active_voice": {
+            "sentence": "They decorate the classroom.",
+            "translation": "他们装饰教室。"
+          },
+          "passive_voice": {
+            "sentence": "The classroom is decorated by them.",
+            "translation": "教室被他们装饰。"
+          }
+        },
+        "simple_past": {
+          "active_voice": {
+            "sentence": "They decorated the classroom yesterday.",
+            "translation": "他们昨天装饰了教室。"
+          },
+          "passive_voice": {
+            "sentence": "The classroom was decorated yesterday.",
+            "translation": "教室昨天被装饰了。"
+          }
+        }
+      }
+    },
+    {
+      "verb": "cut",
+      "meaning": "切；剪",
+      "forms": {
+        "present_simple": "cut / cuts",
+        "simple_past": "cut",
+        "past_participle": "cut"
+      },
+      "sentences": {
+        "present_simple": {
+          "active_voice": {
+            "sentence": "I cut the paper.",
+            "translation": "我剪纸。"
+          },
+          "passive_voice": {
+            "sentence": "The paper is cut by me.",
+            "translation": "纸被我剪。"
+          }
+        },
+        "simple_past": {
+          "active_voice": {
+            "sentence": "I cut the paper yesterday.",
+            "translation": "我昨天剪了纸。"
+          },
+          "passive_voice": {
+            "sentence": "The paper was cut yesterday.",
+            "translation": "纸昨天被剪了。"
+          }
+        }
+      }
+    },
+    {
+      "verb": "build",
+      "meaning": "建造",
+      "forms": {
+        "present_simple": "build / builds",
+        "simple_past": "built",
+        "past_participle": "built"
+      },
+      "sentences": {
+        "present_simple": {
+          "active_voice": {
+            "sentence": "Workers build houses.",
+            "translation": "工人建造房子。"
+          },
+          "passive_voice": {
+            "sentence": "Houses are built by workers.",
+            "translation": "房子由工人建造。"
+          }
+        },
+        "simple_past": {
+          "active_voice": {
+            "sentence": "Workers built this house last year.",
+            "translation": "工人去年建造了这所房子。"
+          },
+          "passive_voice": {
+            "sentence": "This house was built last year.",
+            "translation": "这所房子是去年建造的。"
+          }
+        }
+      }
+    },
+    {
+      "verb": "give",
+      "meaning": "给",
+      "forms": {
+        "present_simple": "give / gives",
+        "simple_past": "gave",
+        "past_participle": "given"
+      },
+      "sentences": {
+        "present_simple": {
+          "active_voice": {
+            "sentence": "The teacher gives us homework.",
+            "translation": "老师给我们布置作业。"
+          },
+          "passive_voice": {
+            "sentence": "We are given homework by the teacher.",
+            "translation": "老师给我们布置作业。"
+          }
+        },
+        "simple_past": {
+          "active_voice": {
+            "sentence": "The teacher gave us homework yesterday.",
+            "translation": "老师昨天给我们布置了作业。"
+          },
+          "passive_voice": {
+            "sentence": "We were given homework yesterday.",
+            "translation": "我们昨天被布置了作业。"
+          }
+        }
+      }
+    },
+    {
+      "verb": "plant",
+      "meaning": "种植",
+      "forms": {
+        "present_simple": "plant / plants",
+        "simple_past": "planted",
+        "past_participle": "planted"
+      },
+      "sentences": {
+        "present_simple": {
+          "active_voice": {
+            "sentence": "The students plant trees.",
+            "translation": "学生们种树。"
+          },
+          "passive_voice": {
+            "sentence": "Trees are planted by the students.",
+            "translation": "树由学生们种植。"
+          }
+        },
+        "simple_past": {
+          "active_voice": {
+            "sentence": "The students planted trees yesterday.",
+            "translation": "学生们昨天种了树。"
+          },
+          "passive_voice": {
+            "sentence": "Trees were planted yesterday.",
+            "translation": "树昨天被种下了。"
+          }
+        }
+      }
+    },
+    {
+      "verb": "interview",
+      "meaning": "采访；面试",
+      "forms": {
+        "present_simple": "interview / interviews",
+        "simple_past": "interviewed",
+        "past_participle": "interviewed"
+      },
+      "sentences": {
+        "present_simple": {
+          "active_voice": {
+            "sentence": "The reporter interviews the singer.",
+            "translation": "记者采访这位歌手。"
+          },
+          "passive_voice": {
+            "sentence": "The singer is interviewed by the reporter.",
+            "translation": "这位歌手接受记者的采访。"
+          }
+        },
+        "simple_past": {
+          "active_voice": {
+            "sentence": "The reporter interviewed the singer yesterday.",
+            "translation": "记者昨天采访了这位歌手。"
+          },
+          "passive_voice": {
+            "sentence": "The singer was interviewed yesterday.",
+            "translation": "这位歌手昨天接受了采访。"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active and Passive Voice Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Active &amp; Passive Voice Practice</h1>
+    <p>Learn the verbs and practise matching and identifying passive sentences.</p>
+  </header>
+
+  <main>
+    <section class="panel" id="section-one">
+      <div class="section-heading">
+        <div><span class="section-number">01</span><h2>Present Simple &amp; Meanings</h2></div>
+        <button class="toggle-btn" id="toggle-meanings" type="button">Hide meanings</button>
+      </div>
+      <div class="two-column-list">
+        <div class="column"><h3>Present simple</h3><div id="present-list" class="list-items"></div></div>
+        <div class="column"><h3>Chinese meaning</h3><div id="meaning-list" class="list-items"></div></div>
+      </div>
+    </section>
+
+    <section class="panel" id="section-two">
+      <div class="section-heading">
+        <div><span class="section-number">02</span><h2>Present Simple &amp; Past Participles</h2></div>
+        <button class="toggle-btn" id="toggle-participles" type="button">Hide meanings</button>
+      </div>
+      <div class="two-column-list">
+        <div class="column"><h3>Present simple</h3><div id="present-list-two" class="list-items"></div></div>
+        <div class="column"><h3>Past participle</h3><div id="participle-list" class="list-items"></div></div>
+      </div>
+    </section>
+
+    <section class="panel" id="section-three">
+      <div class="section-heading">
+        <div><span class="section-number">03</span><h2>Match the Verbs</h2></div>
+        <p class="instruction">Select one verb on the left, then select its past participle on the right.</p>
+      </div>
+      <div class="matching-board">
+        <div class="match-column"><h3>Present simple</h3><div id="match-left" class="match-list"></div></div>
+        <div class="match-lines-wrap"><svg id="match-lines" aria-hidden="true"></svg></div>
+        <div class="match-column"><h3>Past participle</h3><div id="match-right" class="match-list"></div></div>
+      </div>
+      <p id="match-status" class="feedback" aria-live="polite">Choose a verb to begin.</p>
+      <div class="section-actions">
+        <button class="secondary-btn" id="new-round" type="button">New round</button>
+        <button class="primary-btn" id="check-matches" type="button">Check answers</button>
+      </div>
+    </section>
+
+    <section class="panel" id="section-four">
+      <div class="section-heading">
+        <div><span class="section-number">04</span><h2>Find the Passive Voice</h2></div>
+        <p class="instruction">Choose every passive voice sentence. There may be more than one.</p>
+      </div>
+      <div id="sentence-list" class="sentence-list"></div>
+      <div class="section-actions">
+        <button class="primary-btn" id="check-sentences" type="button">Check answers</button>
+      </div>
+      <p id="sentence-status" class="feedback" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>Active &amp; Passive Voice Practice</footer>
+  <script src="script.js"></script>
+</body>
+</html>
